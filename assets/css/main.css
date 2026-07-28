@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+/* ==========================================
+   IMPORTACIONES
+   ========================================== */
+@import url('./layout.css');
+@import url('./components.css');
+@import url('./responsive.css');
+
+/* ==========================================
+   VARIABLES GLOBALES
+   ========================================== */
+:root {
+    /* Colores principales */
+    --color-primary: #4F46E5;
+    --color-primary-light: #6D63FF;
+    --color-primary-dark: #3730A3;
+
+    --color-secondary: #4CD7F6;
+    --color-secondary-dark: #18B8DB;
+
+    --color-tertiary: #A855F7;
+
+    /* Colores neutros / fondo oscuro */
+    --color-background: #0B1326;
+    --color-surface: #151D33;
+    --color-card: #1C243B;
+    --color-card-hover: #252F49;
+    --color-border: #313C57;
+
+    /* Tipografía */
+    --color-title: #F8FAFC;
+    --color-text: #D7DCEC;
+    --color-text-secondary: #A7B1C7;
+    --color-placeholder: #7B859F;
+
+    /* Estados */
+    --color-success: #22C55E;
+    --color-error: #EF4444;
+
+    /* Botones / inputs */
+    --button-primary: var(--color-primary);
+    --button-primary-hover: #4338CA;
+    --input-bg: #1F2942;
+    --input-border: #3B4662;
+    --input-focus: var(--color-primary);
+
+    /* Sombras */
+    --shadow-sm: 0 2px 6px rgba(0,0,0,.20);
+    --shadow-md: 0 8px 18px rgba(0,0,0,.30);
+    --shadow-lg: 0 15px 40px rgba(0,0,0,.45);
+
+    /* Bordes */
+    --radius-xs: 6px;
+    --radius-sm: 10px;
+    --radius-md: 16px;
+    --radius-lg: 24px;
+
+    /* Espaciados */
+    --space-xs: .5rem;
+    --space-sm: .75rem;
+    --space-md: 1rem;
+    --space-lg: 1.5rem;
+    --space-xl: 2rem;
+    --space-2xl: 3rem;
+
+    /* Tipografías */
+    --font-title: "Space Grotesk", sans-serif;
+    --font-body: "Inter", sans-serif;
+
+    /* Tamaños */
+    --fs-xs: .75rem;
+    --fs-sm: .875rem;
+    --fs-md: 1rem;
+    --fs-lg: 1.25rem;
+    --fs-xl: 1.75rem;
+    --fs-2xl: 2.5rem;
+    --fs-3xl: 3.5rem;
+
+    /* Transiciones */
+    --transition: all .3s ease;
+}
+
+/* ==========================================
+   RESET
+   ========================================== */
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-body);
+    background:
+        linear-gradient(rgba(11, 19, 38, 0.88), rgba(11, 19, 38, 0.88)),
+        url('../img/fondo-pagina.avif') center / cover no-repeat fixed;
+    background-color: var(--color-background);
+    color: var(--color-text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+h1, h2, h3, h4 {
+    font-family: var(--font-title);
+    color: var(--color-title);
+}
+
+button, input, textarea, select {
+    font-family: inherit;
+    font-size: inherit;
+}

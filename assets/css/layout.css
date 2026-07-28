@@ -1,0 +1,140 @@
+/* ==========================================
+   LAYOUT — mobile first
+   ========================================== */
+
+.container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 var(--space-md);
+}
+
+/* ----- Header ----- */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background:
+        linear-gradient(rgba(11, 19, 38, 0.92), rgba(11, 19, 38, 0.92)),
+        url('../img/fondo-secciones.avif') center / cover no-repeat;
+    background-color: var(--color-background);
+    border-bottom: 1px solid var(--color-border);
+    z-index: 1000;
+}
+
+.header__container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--space-sm) var(--space-md);
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* menú colapsado en mobile, se expande en responsive.css */
+.header__nav-list {
+    display: none;
+}
+
+/* ----- Hero (Inicio) ----- */
+.hero {
+    padding: calc(80px + var(--space-2xl)) var(--space-md) var(--space-2xl);
+    background:
+        linear-gradient(rgba(11, 19, 38, 0.85), rgba(11, 19, 38, 0.85)),
+        url('../img/fondo-secciones.avif') center / cover no-repeat;
+    background-color: var(--color-background);
+}
+
+.hero__content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xl);
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* ----- Grid de artículos (Inicio: 6, Categorías: 15) ----- */
+.article-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+}
+
+/* ----- Página Categorías: sidebar de filtros + grid ----- */
+.categorias__layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-xl);
+    padding: calc(80px + var(--space-xl)) var(--space-md) var(--space-2xl);
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.filters {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: var(--space-lg);
+    align-self: start;
+}
+
+/* en escritorio el sidebar queda fijo (ver responsive.css) */
+
+/* ----- Página Reseñas ----- */
+.reviews__layout {
+    padding: calc(80px + var(--space-xl)) var(--space-md) var(--space-2xl);
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2xl);
+}
+
+/* ----- Página Comunidad ----- */
+.community__layout {
+    padding: calc(80px + var(--space-xl)) var(--space-md) var(--space-2xl);
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2xl);
+}
+
+/* ----- Página Eventos ----- */
+.events__layout {
+    padding: calc(80px + var(--space-xl)) var(--space-md) var(--space-2xl);
+    max-width: 1300px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2xl);
+}
+
+/* ----- Página Contacto ----- */
+.contact__layout {
+    padding: calc(80px + var(--space-xl)) var(--space-md) var(--space-2xl);
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-2xl);
+}
+
+/* ----- Footer ----- */
+.footer {
+    background:
+        linear-gradient(rgba(11, 19, 38, 0.92), rgba(11, 19, 38, 0.92)),
+        url('../img/fondo-secciones.avif') center / cover no-repeat;
+    background-color: var(--color-background);
+    border-top: 1px solid var(--color-border);
+    padding: var(--space-2xl) var(--space-md) var(--space-lg);
+}
+
+.footer__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-xl);
+    max-width: 1400px;
+    margin: 0 auto;
+}
