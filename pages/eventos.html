@@ -13,7 +13,8 @@
             <a href="../index.html" class="logo">
                 <img src="../assets/img/logo.png" alt="Nexus Tech" class="logo__img">
             </a>
-            <button class="nav__toggle" aria-label="Abrir menú">☰</button>
+            <input type="checkbox" id="nav-toggle" class="nav__toggle-input">
+            <label for="nav-toggle" class="nav__toggle" aria-label="Abrir menú">☰</label>
             <nav>
                 <ul class="header__nav-list">
                     <li><a href="../index.html" class="nav__link">Inicio</a></li>
@@ -24,7 +25,6 @@
                     <li><a href="./contacto.html" class="nav__link">Contacto</a></li>
                 </ul>
             </nav>
-            <a href="./contacto.html" class="btn btn--primary">Suscribirse</a>
         </div>
     </header>
 
@@ -67,7 +67,7 @@
                     <span class="event-card__date">8 de agosto, 2026</span>
                     <h3 class="article-card__title">AI Summit Latam</h3>
                     <p class="article-card__description">Conferencia sobre los últimos avances en inteligencia artificial aplicada a negocios.</p>
-                    <a href="#" class="article-card__link">Sitio oficial →</a>
+                    <a href="#modal-evento-1" class="article-card__link">Sitio oficial →</a>
                 </div>
             </article>
 
@@ -78,7 +78,7 @@
                     <span class="event-card__date">16 de agosto, 2026</span>
                     <h3 class="article-card__title">TechFest Bogotá</h3>
                     <p class="article-card__description">Feria con lanzamientos de gadgets, startups y talleres prácticos.</p>
-                    <a href="#" class="article-card__link">Sitio oficial →</a>
+                    <a href="#modal-evento-2" class="article-card__link">Sitio oficial →</a>
                 </div>
             </article>
 
@@ -89,7 +89,7 @@
                     <span class="event-card__date">22 de agosto, 2026</span>
                     <h3 class="article-card__title">Hackathon Nexus Tech</h3>
                     <p class="article-card__description">48 horas de desarrollo colaborativo con premios para los mejores proyectos.</p>
-                    <a href="#" class="article-card__link">Sitio oficial →</a>
+                    <a href="#modal-evento-3" class="article-card__link">Sitio oficial →</a>
                 </div>
             </article>
 
@@ -100,7 +100,7 @@
                     <span class="event-card__date">30 de agosto, 2026</span>
                     <h3 class="article-card__title">SecureCon</h3>
                     <p class="article-card__description">Congreso enfocado en ciberseguridad empresarial y ethical hacking.</p>
-                    <a href="#" class="article-card__link">Sitio oficial →</a>
+                    <a href="#modal-evento-4" class="article-card__link">Sitio oficial →</a>
                 </div>
             </article>
         </section>
@@ -126,6 +126,63 @@
         </div>
         <p style="text-align:center; margin-top: var(--space-xl); color: var(--color-text-secondary); font-size: var(--fs-sm);">© 2026 Nexus Tech. Todos los derechos reservados.</p>
     </footer>
+
+    <!-- MODALES: Info de eventos (CSS puro, sin JS) -->
+    <div class="modal" id="modal-evento-1">
+        <a href="#" class="modal__overlay" aria-label="Cerrar"></a>
+        <div class="modal__dialog" role="dialog" aria-labelledby="modal-evento-1-title">
+            <a href="#" class="modal__close" aria-label="Cerrar">&times;</a>
+            <span class="modal__tag">8 de agosto, 2026</span>
+            <h2 class="modal__title" id="modal-evento-1-title">AI Summit Latam</h2>
+            <div class="modal__body">
+                <p><strong>Modalidad:</strong> presencial, con transmisión en vivo para inscritos virtuales.</p>
+                <p><strong>Dirigido a:</strong> profesionales y empresas interesadas en aplicar IA a sus procesos de negocio.</p>
+                <p><strong>Incluye:</strong> paneles con expertos, casos de estudio reales y espacio de networking.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-evento-2">
+        <a href="#" class="modal__overlay" aria-label="Cerrar"></a>
+        <div class="modal__dialog" role="dialog" aria-labelledby="modal-evento-2-title">
+            <a href="#" class="modal__close" aria-label="Cerrar">&times;</a>
+            <span class="modal__tag">16 de agosto, 2026</span>
+            <h2 class="modal__title" id="modal-evento-2-title">TechFest Bogotá</h2>
+            <div class="modal__body">
+                <p><strong>Modalidad:</strong> feria presencial de un día completo.</p>
+                <p><strong>Dirigido a:</strong> entusiastas de la tecnología, startups y curiosos de los últimos gadgets.</p>
+                <p><strong>Incluye:</strong> zona de exhibición, talleres prácticos y lanzamientos exclusivos.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-evento-3">
+        <a href="#" class="modal__overlay" aria-label="Cerrar"></a>
+        <div class="modal__dialog" role="dialog" aria-labelledby="modal-evento-3-title">
+            <a href="#" class="modal__close" aria-label="Cerrar">&times;</a>
+            <span class="modal__tag">22 de agosto, 2026</span>
+            <h2 class="modal__title" id="modal-evento-3-title">Hackathon Nexus Tech</h2>
+            <div class="modal__body">
+                <p><strong>Modalidad:</strong> presencial, equipos de hasta 4 personas.</p>
+                <p><strong>Dirigido a:</strong> desarrolladores y diseñadores que quieran construir un proyecto en 48 horas.</p>
+                <p><strong>Incluye:</strong> mentorías durante el evento y premios para los tres mejores proyectos.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-evento-4">
+        <a href="#" class="modal__overlay" aria-label="Cerrar"></a>
+        <div class="modal__dialog" role="dialog" aria-labelledby="modal-evento-4-title">
+            <a href="#" class="modal__close" aria-label="Cerrar">&times;</a>
+            <span class="modal__tag">30 de agosto, 2026</span>
+            <h2 class="modal__title" id="modal-evento-4-title">SecureCon</h2>
+            <div class="modal__body">
+                <p><strong>Modalidad:</strong> presencial, con certificado de asistencia.</p>
+                <p><strong>Dirigido a:</strong> equipos de TI, analistas de seguridad y responsables de infraestructura.</p>
+                <p><strong>Incluye:</strong> charlas técnicas, demostraciones de ethical hacking y sala de vendors.</p>
+            </div>
+        </div>
+    </div>
 
 </body>
 </html>

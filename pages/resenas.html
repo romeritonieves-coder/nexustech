@@ -13,7 +13,8 @@
             <a href="../index.html" class="logo">
                 <img src="../assets/img/logo.png" alt="Nexus Tech" class="logo__img">
             </a>
-            <button class="nav__toggle" aria-label="Abrir menú">☰</button>
+            <input type="checkbox" id="nav-toggle" class="nav__toggle-input">
+            <label for="nav-toggle" class="nav__toggle" aria-label="Abrir menú">☰</label>
             <nav>
                 <ul class="header__nav-list">
                     <li><a href="../index.html" class="nav__link">Inicio</a></li>
@@ -24,14 +25,13 @@
                     <li><a href="./contacto.html" class="nav__link">Contacto</a></li>
                 </ul>
             </nav>
-            <a href="./contacto.html" class="btn btn--primary">Suscribirse</a>
         </div>
     </header>
 
     <main class="reviews__layout">
         <section>
             <h1 class="section-title">Reseñas destacadas</h1>
-            <div class="review-grid" style="display:grid; grid-template-columns:1fr; gap:1.5rem;">
+            <div class="review-grid">
 
                     <article class="review-card">
                         <div class="review-card__image-wrapper">
@@ -42,20 +42,20 @@
                             <h3 class="article-card__title">Phoenix X1 Pro</h3>
                             <div class="review-card__stars">★★★★☆</div>
                             <p class="article-card__description">Pantalla brillante, batería sólida y cámara consistente en baja luz.</p>
-                            <a href="#" class="article-card__link">Leer más →</a>
+                            <a href="#modal-resena-1" class="article-card__link">Leer más →</a>
                         </div>
                     </article>
 
                     <article class="review-card">
                         <div class="review-card__image-wrapper">
                             <!-- IMG 02 resenas -->
-                            <img src="../assets/img/resena-producto-02.jpg" alt="Laptop ultradelgada 2026" class="review-card__image">
+                            <img src="../assets/img/aerbook.jpg" alt="Laptop ultradelgada 2026" class="review-card__image">
                         </div>
                         <div class="review-card__body">
                             <h3 class="article-card__title">AeroBook 14</h3>
                             <div class="review-card__stars">★★★★★</div>
                             <p class="article-card__description">Ligera, silenciosa y con autonomía de más de 14 horas.</p>
-                            <a href="#" class="article-card__link">Leer más →</a>
+                            <a href="#modal-resena-2" class="article-card__link">Leer más →</a>
                         </div>
                     </article>
 
@@ -68,20 +68,20 @@
                             <h3 class="article-card__title">SoundWave ANC</h3>
                             <div class="review-card__stars">★★★★☆</div>
                             <p class="article-card__description">Cancelación de ruido eficaz a un precio competitivo.</p>
-                            <a href="#" class="article-card__link">Leer más →</a>
+                            <a href="#modal-resena-3" class="article-card__link">Leer más →</a>
                         </div>
                     </article>
 
                     <article class="review-card">
                         <div class="review-card__image-wrapper">
                             <!-- IMG 04 resenas -->
-                            <img src="../assets/img/resena-producto-04.jpg" alt="Smartwatch deportivo" class="review-card__image">
+                            <img src="../assets/img/PulseFit Watch.jpg" alt="Smartwatch deportivo" class="review-card__image">
                         </div>
                         <div class="review-card__body">
                             <h3 class="article-card__title">PulseFit Watch</h3>
                             <div class="review-card__stars">★★★☆☆</div>
                             <p class="article-card__description">Buen monitoreo de salud, app aún con margen de mejora.</p>
-                            <a href="#" class="article-card__link">Leer más →</a>
+                            <a href="#modal-resena-4" class="article-card__link">Leer más →</a>
                         </div>
                     </article>
 
@@ -173,6 +173,63 @@
         </div>
         <p style="text-align:center; margin-top: var(--space-xl); color: var(--color-text-secondary); font-size: var(--fs-sm);">© 2026 Nexus Tech. Todos los derechos reservados.</p>
     </footer>
+
+    <!-- MODALES: Info de producto (CSS puro, sin JS) -->
+    <div class="modal" id="modal-resena-1">
+        <a href="#" class="modal__overlay" aria-label="Cerrar"></a>
+        <div class="modal__dialog" role="dialog" aria-labelledby="modal-resena-1-title">
+            <a href="#" class="modal__close" aria-label="Cerrar">&times;</a>
+            <span class="modal__tag">★★★★☆ · 4.2 / 5</span>
+            <h2 class="modal__title" id="modal-resena-1-title">Phoenix X1 Pro</h2>
+            <div class="modal__body">
+                <p><strong>Especificaciones:</strong> pantalla 6.7" OLED, 256GB de almacenamiento, batería de 5000mAh.</p>
+                <p><strong>Precio estimado:</strong> $3.200.000 COP.</p>
+                <p><strong>Lo mejor:</strong> pantalla brillante, batería sólida y buena cámara en condiciones de poca luz.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-resena-2">
+        <a href="#" class="modal__overlay" aria-label="Cerrar"></a>
+        <div class="modal__dialog" role="dialog" aria-labelledby="modal-resena-2-title">
+            <a href="#" class="modal__close" aria-label="Cerrar">&times;</a>
+            <span class="modal__tag">★★★★★ · 4.8 / 5</span>
+            <h2 class="modal__title" id="modal-resena-2-title">AeroBook 14</h2>
+            <div class="modal__body">
+                <p><strong>Especificaciones:</strong> pantalla 14" 2.8K, 16GB de RAM, 512GB SSD.</p>
+                <p><strong>Precio estimado:</strong> $5.800.000 COP.</p>
+                <p><strong>Lo mejor:</strong> ligera, silenciosa y con autonomía de más de 14 horas de uso.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-resena-3">
+        <a href="#" class="modal__overlay" aria-label="Cerrar"></a>
+        <div class="modal__dialog" role="dialog" aria-labelledby="modal-resena-3-title">
+            <a href="#" class="modal__close" aria-label="Cerrar">&times;</a>
+            <span class="modal__tag">★★★★☆ · 4.1 / 5</span>
+            <h2 class="modal__title" id="modal-resena-3-title">SoundWave ANC</h2>
+            <div class="modal__body">
+                <p><strong>Especificaciones:</strong> cancelación de ruido híbrida, hasta 30 horas de batería.</p>
+                <p><strong>Precio estimado:</strong> $450.000 COP.</p>
+                <p><strong>Lo mejor:</strong> cancelación de ruido eficaz a un precio muy competitivo frente a la competencia.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-resena-4">
+        <a href="#" class="modal__overlay" aria-label="Cerrar"></a>
+        <div class="modal__dialog" role="dialog" aria-labelledby="modal-resena-4-title">
+            <a href="#" class="modal__close" aria-label="Cerrar">&times;</a>
+            <span class="modal__tag">★★★☆☆ · 3.6 / 5</span>
+            <h2 class="modal__title" id="modal-resena-4-title">PulseFit Watch</h2>
+            <div class="modal__body">
+                <p><strong>Especificaciones:</strong> GPS integrado, monitor de SpO2, hasta 7 días de batería.</p>
+                <p><strong>Precio estimado:</strong> $650.000 COP.</p>
+                <p><strong>Lo mejor:</strong> buen monitoreo de salud en general, aunque la app aún tiene margen de mejora.</p>
+            </div>
+        </div>
+    </div>
 
 </body>
 </html>

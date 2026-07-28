@@ -4,8 +4,7 @@
 
 /* ----- Logo ----- */
 .logo__img {
-    height: 150px;
-    
+    height: 44px;
 }
 
 /* ----- Navegación ----- */
@@ -137,7 +136,16 @@
     max-width: 55ch;
 }
 
+.hero__image-wrapper {
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-lg);
+}
+
 .hero__image {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
     border-radius: var(--radius-lg);
     border: 1px solid var(--color-border);
 }
@@ -544,4 +552,98 @@
 
 .footer__link:hover {
     color: var(--color-primary-light);
+}
+
+/* ----- Modal (CSS puro, se activa con :target) ----- */
+.modal {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: var(--space-md);
+}
+
+.modal:target {
+    display: flex;
+}
+
+.modal__overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(11, 19, 38, 0.75);
+    backdrop-filter: blur(3px);
+}
+
+.modal__dialog {
+    position: relative;
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+    max-width: 520px;
+    width: 100%;
+    max-height: 85vh;
+    overflow-y: auto;
+    padding: var(--space-xl);
+    animation: modal-pop .18s ease-out;
+}
+
+@keyframes modal-pop {
+    from { opacity: 0; transform: translateY(8px) scale(.97); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.modal__close {
+    position: absolute;
+    top: var(--space-sm);
+    right: var(--space-sm);
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: var(--radius-sm);
+    background: var(--color-surface);
+    color: var(--color-text);
+    font-size: var(--fs-lg);
+    line-height: 1;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.modal__close:hover {
+    background: var(--color-card-hover);
+}
+
+.modal__tag {
+    display: inline-block;
+    padding: var(--space-xs) var(--space-sm);
+    background: var(--color-surface);
+    border: 1px solid var(--color-primary);
+    border-radius: var(--radius-sm);
+    color: var(--color-primary-light);
+    font-size: var(--fs-xs);
+    text-transform: uppercase;
+    letter-spacing: .08em;
+    margin-bottom: var(--space-md);
+}
+
+.modal__title {
+    font-size: var(--fs-xl);
+    margin-bottom: var(--space-md);
+}
+
+.modal__body {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+    color: var(--color-text-secondary);
+    margin-bottom: var(--space-lg);
+}
+
+.modal__body strong {
+    color: var(--color-text);
 }
