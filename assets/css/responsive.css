@@ -1,0 +1,96 @@
+/* ==========================================
+   MEDIA QUERIES — mobile first
+   ========================================== */
+
+/* ----- Tablet: 600px+ ----- */
+@media (min-width: 600px) {
+    .article-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero__title {
+        font-size: var(--fs-3xl);
+    }
+
+    .footer__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact__layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ----- Escritorio pequeño: 768px+ ----- */
+@media (min-width: 768px) {
+    .header__nav-list {
+        display: flex;
+        gap: var(--space-lg);
+    }
+
+    .nav__toggle {
+        display: none;
+    }
+
+    .categorias__layout {
+        grid-template-columns: 260px 1fr;
+    }
+
+    .filters {
+        position: sticky;
+        top: calc(80px + var(--space-lg));
+        height: fit-content;
+    }
+
+    .article-grid--categorias {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ----- Escritorio: 1024px+ ----- */
+@media (min-width: 1024px) {
+    .hero__content {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .hero__text {
+        flex: 1;
+    }
+
+    .hero__image-wrapper {
+        flex: 1;
+    }
+
+    .article-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .article-grid--categorias {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .review-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .event-card {
+        grid-template-columns: 280px 1fr;
+    }
+
+    .footer__grid {
+        grid-template-columns: 2fr 1fr 1fr 1fr;
+    }
+
+    .contact__layout {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* ----- Escritorio grande: 1280px+ ----- */
+@media (min-width: 1280px) {
+    .container,
+    .header__container {
+        padding: 0 var(--space-xl);
+    }
+}
