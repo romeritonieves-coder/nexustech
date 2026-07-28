@@ -24,6 +24,7 @@
 }
 
 .header__container {
+    position: relative;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -37,13 +38,22 @@
     display: none;
 }
 
+/* Checkbox oculto que controla el menú (truco CSS-only, sin JS) */
+.nav__toggle-input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.nav__toggle {
+    cursor: pointer;
+    user-select: none;
+}
+
 /* ----- Hero (Inicio) ----- */
 .hero {
     padding: calc(80px + var(--space-2xl)) var(--space-md) var(--space-2xl);
-    background:
-        linear-gradient(rgba(11, 19, 38, 0.85), rgba(11, 19, 38, 0.85)),
-        url('../img/fondo-secciones.avif') center / cover no-repeat;
-    background-color: var(--color-background);
+    background: var(--color-surface);
 }
 
 .hero__content {
@@ -89,6 +99,12 @@
     display: flex;
     flex-direction: column;
     gap: var(--space-2xl);
+}
+
+.review-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
 }
 
 /* ----- Página Comunidad ----- */

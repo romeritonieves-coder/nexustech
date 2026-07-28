@@ -14,7 +14,8 @@
                 <img src="./assets/img/logo.png" alt="Nexus Tech" class="logo__img">
             </a>
 
-            <button class="nav__toggle" aria-label="Abrir menú">☰</button>
+            <input type="checkbox" id="nav-toggle" class="nav__toggle-input">
+            <label for="nav-toggle" class="nav__toggle" aria-label="Abrir menú">☰</label>
 
             <nav>
                 <ul class="header__nav-list">
@@ -27,7 +28,6 @@
                 </ul>
             </nav>
 
-            <a href="./pages/contacto.html" class="btn btn--primary">Suscribirse</a>
         </div>
     </header>
 
@@ -39,7 +39,7 @@
                     <span class="hero__tag">Tecnología de vanguardia</span>
                     <h1 class="hero__title">Explora las últimas tendencias en <span class="hero__highlight">tecnología</span></h1>
                     <p class="hero__description">Noticias, análisis y guías sobre el mundo tech, escritas para una nueva generación de lectores.</p>
-                    <a href="./pages/categorias.html" class="btn btn--primary">Leer más</a>
+                    <a href="#modal-info" class="btn btn--primary">Leer más</a>
                 </div>
                 <div class="hero__image-wrapper">
                     <!-- IMG 01: Hero -->
@@ -203,6 +203,24 @@
         </div>
         <p style="text-align:center; margin-top: var(--space-xl); color: var(--color-text-secondary); font-size: var(--fs-sm);">© 2026 Nexus Tech. Todos los derechos reservados.</p>
     </footer>
+
+    <!-- MODAL: Info sobre Nexus Tech (CSS puro, sin JS) -->
+    <div class="modal" id="modal-info">
+        <a href="#" class="modal__overlay" aria-label="Cerrar"></a>
+        <div class="modal__dialog" role="dialog" aria-labelledby="modal-info-title">
+            <a href="#" class="modal__close" aria-label="Cerrar">&times;</a>
+            <span class="modal__tag">Sobre Nexus Tech</span>
+            <h2 class="modal__title" id="modal-info-title">¿Qué encuentras aquí?</h2>
+            <div class="modal__body">
+                <p><strong>Categorías:</strong> artículos organizados por tema (Inteligencia Artificial, Gadgets, Ciberseguridad, Desarrollo de Software, Tendencias) para que encuentres justo lo que te interesa.</p>
+                <p><strong>Reseñas:</strong> análisis a fondo de productos y herramientas tech, con comparativas reales y sin filtros de marca.</p>
+                <p><strong>Comunidad:</strong> espacio para comentar, debatir y compartir con otros lectores apasionados por la tecnología.</p>
+                <p><strong>Eventos:</strong> conferencias, ferias, hackathons y congresos del mundo tech, con fechas y enlaces de referencia.</p>
+                <p><strong>Suscripción:</strong> recibe un resumen semanal con lo más relevante, directo a tu correo, sin spam.</p>
+            </div>
+            <a href="./pages/categorias.html" class="btn btn--primary">Ver categorías</a>
+        </div>
+    </div>
 
 </body>
 </html>

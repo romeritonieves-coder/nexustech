@@ -13,7 +13,8 @@
             <a href="../index.html" class="logo">
                 <img src="../assets/img/logo.png" alt="Nexus Tech" class="logo__img">
             </a>
-            <button class="nav__toggle" aria-label="Abrir menú">☰</button>
+            <input type="checkbox" id="nav-toggle" class="nav__toggle-input">
+            <label for="nav-toggle" class="nav__toggle" aria-label="Abrir menú">☰</label>
             <nav>
                 <ul class="header__nav-list">
                     <li><a href="../index.html" class="nav__link">Inicio</a></li>
@@ -24,12 +25,12 @@
                     <li><a href="./contacto.html" class="nav__link">Contacto</a></li>
                 </ul>
             </nav>
-            <a href="./contacto.html" class="btn btn--primary">Suscribirse</a>
         </div>
     </header>
 
     <main class="categorias__layout">
 
+        <!-- SIDEBAR DE FILTROS (visual, no funcional) -->
         <aside class="filters">
             <h2 class="filters__title">Filtros</h2>
             <input type="search" class="filters__search" placeholder="Buscar artículos...">
@@ -51,12 +52,14 @@
             </div>
         </aside>
 
+        <!-- LISTADO DE 15 ARTÍCULOS -->
         <section>
             <h1 class="section-title" style="text-align:left; margin-top:0;">Categorías</h1>
             <div class="article-grid article-grid--categorias">
 
                 <article class="article-card">
                     <div class="article-card__image-wrapper">
+                        <!-- IMG 01 categorias -->
                         <img src="../assets/img/categorias-articulo-01.jpg" alt="ChatGPT vs Gemini: comparativa 2026" class="article-card__image">
                         <span class="article-card__category">Inteligencia Artificial</span>
                     </div>
@@ -67,12 +70,13 @@
                         </div>
                         <h3 class="article-card__title">ChatGPT vs Gemini: comparativa 2026</h3>
                         <p class="article-card__description">Análisis y contexto sobre inteligencia artificial explicado de forma clara.</p>
-                        <a href="#" class="article-card__link">Leer más →</a>
+                        <a href="#modal-articulo-1" class="article-card__link">Leer más →</a>
                     </div>
                 </article>
 
                 <article class="article-card">
                     <div class="article-card__image-wrapper">
+                        <!-- IMG 02 categorias -->
                         <img src="../assets/img/categorias-articulo-02.jpg" alt="El nuevo procesador ARM que promete duplicar la batería" class="article-card__image">
                         <span class="article-card__category">Gadgets</span>
                     </div>
@@ -83,12 +87,13 @@
                         </div>
                         <h3 class="article-card__title">El nuevo procesador ARM que promete duplicar la batería</h3>
                         <p class="article-card__description">Análisis y contexto sobre gadgets explicado de forma clara.</p>
-                        <a href="#" class="article-card__link">Leer más →</a>
+                        <a href="#modal-articulo-2" class="article-card__link">Leer más →</a>
                     </div>
                 </article>
 
                 <article class="article-card">
                     <div class="article-card__image-wrapper">
+                        <!-- IMG 03 categorias -->
                         <img src="../assets/img/categorias-articulo-03.jpg" alt="Cómo detectar un correo de phishing en segundos" class="article-card__image">
                         <span class="article-card__category">Ciberseguridad</span>
                     </div>
@@ -99,12 +104,13 @@
                         </div>
                         <h3 class="article-card__title">Cómo detectar un correo de phishing en segundos</h3>
                         <p class="article-card__description">Análisis y contexto sobre ciberseguridad explicado de forma clara.</p>
-                        <a href="#" class="article-card__link">Leer más →</a>
+                        <a href="#modal-articulo-3" class="article-card__link">Leer más →</a>
                     </div>
                 </article>
 
                 <article class="article-card">
                     <div class="article-card__image-wrapper">
+                        <!-- IMG 04 categorias -->
                         <img src="../assets/img/categorias-articulo-04.jpg" alt="10 atajos de teclado que todo dev debería conocer" class="article-card__image">
                         <span class="article-card__category">Desarrollo de Software</span>
                     </div>
@@ -115,12 +121,13 @@
                         </div>
                         <h3 class="article-card__title">10 atajos de teclado que todo dev debería conocer</h3>
                         <p class="article-card__description">Análisis y contexto sobre desarrollo de software explicado de forma clara.</p>
-                        <a href="#" class="article-card__link">Leer más →</a>
+                        <a href="#modal-articulo-4" class="article-card__link">Leer más →</a>
                     </div>
                 </article>
 
                 <article class="article-card">
                     <div class="article-card__image-wrapper">
+                        <!-- IMG 05 categorias -->
                         <img src="../assets/img/categorias-articulo-05.jpg" alt="La computación cuántica da un salto silencioso" class="article-card__image">
                         <span class="article-card__category">Tendencias</span>
                     </div>
@@ -131,12 +138,13 @@
                         </div>
                         <h3 class="article-card__title">La computación cuántica da un salto silencioso</h3>
                         <p class="article-card__description">Análisis y contexto sobre tendencias explicado de forma clara.</p>
-                        <a href="#" class="article-card__link">Leer más →</a>
+                        <a href="#modal-articulo-5" class="article-card__link">Leer más →</a>
                     </div>
                 </article>
 
                 <article class="article-card">
                     <div class="article-card__image-wrapper">
+                        <!-- IMG 06 categorias -->
                         <img src="../assets/img/categorias-articulo-06.jpg" alt="Auriculares con cancelación de ruido: guía de compra" class="article-card__image">
                         <span class="article-card__category">Inteligencia Artificial</span>
                     </div>
@@ -147,12 +155,13 @@
                         </div>
                         <h3 class="article-card__title">Auriculares con cancelación de ruido: guía de compra</h3>
                         <p class="article-card__description">Análisis y contexto sobre inteligencia artificial explicado de forma clara.</p>
-                        <a href="#" class="article-card__link">Leer más →</a>
+                        <a href="#modal-articulo-6" class="article-card__link">Leer más →</a>
                     </div>
                 </article>
 
                 <article class="article-card">
                     <div class="article-card__image-wrapper">
+                        <!-- IMG 07 categorias -->
                         <img src="../assets/img/categorias-articulo-07.jpg" alt="Ransomware as a Service: la amenaza que crece" class="article-card__image">
                         <span class="article-card__category">Gadgets</span>
                     </div>
@@ -163,12 +172,13 @@
                         </div>
                         <h3 class="article-card__title">Ransomware as a Service: la amenaza que crece</h3>
                         <p class="article-card__description">Análisis y contexto sobre gadgets explicado de forma clara.</p>
-                        <a href="#" class="article-card__link">Leer más →</a>
+                        <a href="#modal-articulo-7" class="article-card__link">Leer más →</a>
                     </div>
                 </article>
 
                 <article class="article-card">
                     <div class="article-card__image-wrapper">
+                        <!-- IMG 08 categorias -->
                         <img src="../assets/img/categorias-articulo-08.jpg" alt="Frameworks JavaScript: qué elegir en 2026" class="article-card__image">
                         <span class="article-card__category">Ciberseguridad</span>
                     </div>
@@ -179,12 +189,13 @@
                         </div>
                         <h3 class="article-card__title">Frameworks JavaScript: qué elegir en 2026</h3>
                         <p class="article-card__description">Análisis y contexto sobre ciberseguridad explicado de forma clara.</p>
-                        <a href="#" class="article-card__link">Leer más →</a>
+                        <a href="#modal-articulo-8" class="article-card__link">Leer más →</a>
                     </div>
                 </article>
 
                 <article class="article-card">
                     <div class="article-card__image-wrapper">
+                        <!-- IMG 09 categorias -->
                         <img src="../assets/img/categorias-articulo-09.jpg" alt="Realidad aumentada en el retail: casos reales" class="article-card__image">
                         <span class="article-card__category">Desarrollo de Software</span>
                     </div>
@@ -195,12 +206,13 @@
                         </div>
                         <h3 class="article-card__title">Realidad aumentada en el retail: casos reales</h3>
                         <p class="article-card__description">Análisis y contexto sobre desarrollo de software explicado de forma clara.</p>
-                        <a href="#" class="article-card__link">Leer más →</a>
+                        <a href="#modal-articulo-9" class="article-card__link">Leer más →</a>
                     </div>
                 </article>
 
                 <article class="article-card">
                     <div class="article-card__image-wrapper">
+                        <!-- IMG 10 categorias -->
                         <img src="../assets/img/categorias-articulo-10.jpg" alt="Robots domésticos: ¿listos para el hogar?" class="article-card__image">
                         <span class="article-card__category">Tendencias</span>
                     </div>
@@ -211,12 +223,13 @@
                         </div>
                         <h3 class="article-card__title">Robots domésticos: ¿listos para el hogar?</h3>
                         <p class="article-card__description">Análisis y contexto sobre tendencias explicado de forma clara.</p>
-                        <a href="#" class="article-card__link">Leer más →</a>
+                        <a href="#modal-articulo-10" class="article-card__link">Leer más →</a>
                     </div>
                 </article>
 
                 <article class="article-card">
                     <div class="article-card__image-wrapper">
+                        <!-- IMG 11 categorias -->
                         <img src="../assets/img/categorias-articulo-11.jpg" alt="Autenticación sin contraseña: el estándar que llega" class="article-card__image">
                         <span class="article-card__category">Inteligencia Artificial</span>
                     </div>
@@ -227,12 +240,13 @@
                         </div>
                         <h3 class="article-card__title">Autenticación sin contraseña: el estándar que llega</h3>
                         <p class="article-card__description">Análisis y contexto sobre inteligencia artificial explicado de forma clara.</p>
-                        <a href="#" class="article-card__link">Leer más →</a>
+                        <a href="#modal-articulo-11" class="article-card__link">Leer más →</a>
                     </div>
                 </article>
 
                 <article class="article-card">
                     <div class="article-card__image-wrapper">
+                        <!-- IMG 12 categorias -->
                         <img src="../assets/img/categorias-articulo-12.jpg" alt="Clean code: principios que siguen vigentes" class="article-card__image">
                         <span class="article-card__category">Gadgets</span>
                     </div>
@@ -243,12 +257,13 @@
                         </div>
                         <h3 class="article-card__title">Clean code: principios que siguen vigentes</h3>
                         <p class="article-card__description">Análisis y contexto sobre gadgets explicado de forma clara.</p>
-                        <a href="#" class="article-card__link">Leer más →</a>
+                        <a href="#modal-articulo-12" class="article-card__link">Leer más →</a>
                     </div>
                 </article>
 
                 <article class="article-card">
                     <div class="article-card__image-wrapper">
+                        <!-- IMG 13 categorias -->
                         <img src="../assets/img/categorias-articulo-13.jpg" alt="Ciudades inteligentes: sensores por todas partes" class="article-card__image">
                         <span class="article-card__category">Ciberseguridad</span>
                     </div>
@@ -259,12 +274,13 @@
                         </div>
                         <h3 class="article-card__title">Ciudades inteligentes: sensores por todas partes</h3>
                         <p class="article-card__description">Análisis y contexto sobre ciberseguridad explicado de forma clara.</p>
-                        <a href="#" class="article-card__link">Leer más →</a>
+                        <a href="#modal-articulo-13" class="article-card__link">Leer más →</a>
                     </div>
                 </article>
 
                 <article class="article-card">
                     <div class="article-card__image-wrapper">
+                        <!-- IMG 14 categorias -->
                         <img src="../assets/img/categorias-articulo-14.jpg" alt="Smartwatches con monitoreo de salud avanzado" class="article-card__image">
                         <span class="article-card__category">Desarrollo de Software</span>
                     </div>
@@ -275,12 +291,13 @@
                         </div>
                         <h3 class="article-card__title">Smartwatches con monitoreo de salud avanzado</h3>
                         <p class="article-card__description">Análisis y contexto sobre desarrollo de software explicado de forma clara.</p>
-                        <a href="#" class="article-card__link">Leer más →</a>
+                        <a href="#modal-articulo-14" class="article-card__link">Leer más →</a>
                     </div>
                 </article>
 
                 <article class="article-card">
                     <div class="article-card__image-wrapper">
+                        <!-- IMG 15 categorias -->
                         <img src="../assets/img/categorias-articulo-15.jpg" alt="Zero Trust: el modelo de seguridad que se impone" class="article-card__image">
                         <span class="article-card__category">Tendencias</span>
                     </div>
@@ -291,11 +308,12 @@
                         </div>
                         <h3 class="article-card__title">Zero Trust: el modelo de seguridad que se impone</h3>
                         <p class="article-card__description">Análisis y contexto sobre tendencias explicado de forma clara.</p>
-                        <a href="#" class="article-card__link">Leer más →</a>
+                        <a href="#modal-articulo-15" class="article-card__link">Leer más →</a>
                     </div>
                 </article>
             </div>
 
+            <!-- PAGINACIÓN SIMULADA -->
             <nav class="pagination" aria-label="Paginación">
                 <a href="#" class="pagination__link">Anterior</a>
                 <a href="#" class="pagination__link pagination__link--active">1</a>
@@ -329,6 +347,202 @@
         </div>
         <p style="text-align:center; margin-top: var(--space-xl); color: var(--color-text-secondary); font-size: var(--fs-sm);">© 2026 Nexus Tech. Todos los derechos reservados.</p>
     </footer>
+
+    <!-- MODALES: Info de artículos (CSS puro, sin JS) -->
+    <div class="modal" id="modal-articulo-1">
+        <a href="#" class="modal__overlay" aria-label="Cerrar"></a>
+        <div class="modal__dialog" role="dialog" aria-labelledby="modal-articulo-1-title">
+            <a href="#" class="modal__close" aria-label="Cerrar">&times;</a>
+            <span class="modal__tag">Inteligencia Artificial</span>
+            <h2 class="modal__title" id="modal-articulo-1-title">ChatGPT vs Gemini: comparativa 2026</h2>
+            <div class="modal__body">
+                <p>Este artículo se enfoca en el impacto práctico de la IA en el día a día, sin tecnicismos innecesarios.</p>
+                <p>Forma parte de la categoría <strong>Inteligencia Artificial</strong> dentro de Nexus Tech, junto a otros artículos relacionados que puedes explorar desde los filtros de la izquierda.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-articulo-2">
+        <a href="#" class="modal__overlay" aria-label="Cerrar"></a>
+        <div class="modal__dialog" role="dialog" aria-labelledby="modal-articulo-2-title">
+            <a href="#" class="modal__close" aria-label="Cerrar">&times;</a>
+            <span class="modal__tag">Gadgets</span>
+            <h2 class="modal__title" id="modal-articulo-2-title">El nuevo procesador ARM que promete duplicar la batería</h2>
+            <div class="modal__body">
+                <p>Este artículo se enfoca en las especificaciones y el valor real que aporta este dispositivo frente a sus competidores.</p>
+                <p>Forma parte de la categoría <strong>Gadgets</strong> dentro de Nexus Tech, junto a otros artículos relacionados que puedes explorar desde los filtros de la izquierda.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-articulo-3">
+        <a href="#" class="modal__overlay" aria-label="Cerrar"></a>
+        <div class="modal__dialog" role="dialog" aria-labelledby="modal-articulo-3-title">
+            <a href="#" class="modal__close" aria-label="Cerrar">&times;</a>
+            <span class="modal__tag">Ciberseguridad</span>
+            <h2 class="modal__title" id="modal-articulo-3-title">Cómo detectar un correo de phishing en segundos</h2>
+            <div class="modal__body">
+                <p>Este artículo se enfoca en los riesgos concretos y las medidas que puedes aplicar hoy mismo para protegerte.</p>
+                <p>Forma parte de la categoría <strong>Ciberseguridad</strong> dentro de Nexus Tech, junto a otros artículos relacionados que puedes explorar desde los filtros de la izquierda.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-articulo-4">
+        <a href="#" class="modal__overlay" aria-label="Cerrar"></a>
+        <div class="modal__dialog" role="dialog" aria-labelledby="modal-articulo-4-title">
+            <a href="#" class="modal__close" aria-label="Cerrar">&times;</a>
+            <span class="modal__tag">Desarrollo de Software</span>
+            <h2 class="modal__title" id="modal-articulo-4-title">10 atajos de teclado que todo dev debería conocer</h2>
+            <div class="modal__body">
+                <p>Este artículo se enfoca en buenas prácticas y ejemplos aplicables directamente en tus proyectos.</p>
+                <p>Forma parte de la categoría <strong>Desarrollo de Software</strong> dentro de Nexus Tech, junto a otros artículos relacionados que puedes explorar desde los filtros de la izquierda.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-articulo-5">
+        <a href="#" class="modal__overlay" aria-label="Cerrar"></a>
+        <div class="modal__dialog" role="dialog" aria-labelledby="modal-articulo-5-title">
+            <a href="#" class="modal__close" aria-label="Cerrar">&times;</a>
+            <span class="modal__tag">Tendencias</span>
+            <h2 class="modal__title" id="modal-articulo-5-title">La computación cuántica da un salto silencioso</h2>
+            <div class="modal__body">
+                <p>Este artículo se enfoca en hacia dónde va esta tecnología y qué tan cerca está de llegar al mercado masivo.</p>
+                <p>Forma parte de la categoría <strong>Tendencias</strong> dentro de Nexus Tech, junto a otros artículos relacionados que puedes explorar desde los filtros de la izquierda.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-articulo-6">
+        <a href="#" class="modal__overlay" aria-label="Cerrar"></a>
+        <div class="modal__dialog" role="dialog" aria-labelledby="modal-articulo-6-title">
+            <a href="#" class="modal__close" aria-label="Cerrar">&times;</a>
+            <span class="modal__tag">Inteligencia Artificial</span>
+            <h2 class="modal__title" id="modal-articulo-6-title">Auriculares con cancelación de ruido: guía de compra</h2>
+            <div class="modal__body">
+                <p>Este artículo se enfoca en el impacto práctico de la IA en el día a día, sin tecnicismos innecesarios.</p>
+                <p>Forma parte de la categoría <strong>Inteligencia Artificial</strong> dentro de Nexus Tech, junto a otros artículos relacionados que puedes explorar desde los filtros de la izquierda.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-articulo-7">
+        <a href="#" class="modal__overlay" aria-label="Cerrar"></a>
+        <div class="modal__dialog" role="dialog" aria-labelledby="modal-articulo-7-title">
+            <a href="#" class="modal__close" aria-label="Cerrar">&times;</a>
+            <span class="modal__tag">Gadgets</span>
+            <h2 class="modal__title" id="modal-articulo-7-title">Ransomware as a Service: la amenaza que crece</h2>
+            <div class="modal__body">
+                <p>Este artículo se enfoca en las especificaciones y el valor real que aporta este dispositivo frente a sus competidores.</p>
+                <p>Forma parte de la categoría <strong>Gadgets</strong> dentro de Nexus Tech, junto a otros artículos relacionados que puedes explorar desde los filtros de la izquierda.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-articulo-8">
+        <a href="#" class="modal__overlay" aria-label="Cerrar"></a>
+        <div class="modal__dialog" role="dialog" aria-labelledby="modal-articulo-8-title">
+            <a href="#" class="modal__close" aria-label="Cerrar">&times;</a>
+            <span class="modal__tag">Ciberseguridad</span>
+            <h2 class="modal__title" id="modal-articulo-8-title">Frameworks JavaScript: qué elegir en 2026</h2>
+            <div class="modal__body">
+                <p>Este artículo se enfoca en los riesgos concretos y las medidas que puedes aplicar hoy mismo para protegerte.</p>
+                <p>Forma parte de la categoría <strong>Ciberseguridad</strong> dentro de Nexus Tech, junto a otros artículos relacionados que puedes explorar desde los filtros de la izquierda.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-articulo-9">
+        <a href="#" class="modal__overlay" aria-label="Cerrar"></a>
+        <div class="modal__dialog" role="dialog" aria-labelledby="modal-articulo-9-title">
+            <a href="#" class="modal__close" aria-label="Cerrar">&times;</a>
+            <span class="modal__tag">Desarrollo de Software</span>
+            <h2 class="modal__title" id="modal-articulo-9-title">Realidad aumentada en el retail: casos reales</h2>
+            <div class="modal__body">
+                <p>Este artículo se enfoca en buenas prácticas y ejemplos aplicables directamente en tus proyectos.</p>
+                <p>Forma parte de la categoría <strong>Desarrollo de Software</strong> dentro de Nexus Tech, junto a otros artículos relacionados que puedes explorar desde los filtros de la izquierda.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-articulo-10">
+        <a href="#" class="modal__overlay" aria-label="Cerrar"></a>
+        <div class="modal__dialog" role="dialog" aria-labelledby="modal-articulo-10-title">
+            <a href="#" class="modal__close" aria-label="Cerrar">&times;</a>
+            <span class="modal__tag">Tendencias</span>
+            <h2 class="modal__title" id="modal-articulo-10-title">Robots domésticos: ¿listos para el hogar?</h2>
+            <div class="modal__body">
+                <p>Este artículo se enfoca en hacia dónde va esta tecnología y qué tan cerca está de llegar al mercado masivo.</p>
+                <p>Forma parte de la categoría <strong>Tendencias</strong> dentro de Nexus Tech, junto a otros artículos relacionados que puedes explorar desde los filtros de la izquierda.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-articulo-11">
+        <a href="#" class="modal__overlay" aria-label="Cerrar"></a>
+        <div class="modal__dialog" role="dialog" aria-labelledby="modal-articulo-11-title">
+            <a href="#" class="modal__close" aria-label="Cerrar">&times;</a>
+            <span class="modal__tag">Inteligencia Artificial</span>
+            <h2 class="modal__title" id="modal-articulo-11-title">Autenticación sin contraseña: el estándar que llega</h2>
+            <div class="modal__body">
+                <p>Este artículo se enfoca en el impacto práctico de la IA en el día a día, sin tecnicismos innecesarios.</p>
+                <p>Forma parte de la categoría <strong>Inteligencia Artificial</strong> dentro de Nexus Tech, junto a otros artículos relacionados que puedes explorar desde los filtros de la izquierda.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-articulo-12">
+        <a href="#" class="modal__overlay" aria-label="Cerrar"></a>
+        <div class="modal__dialog" role="dialog" aria-labelledby="modal-articulo-12-title">
+            <a href="#" class="modal__close" aria-label="Cerrar">&times;</a>
+            <span class="modal__tag">Gadgets</span>
+            <h2 class="modal__title" id="modal-articulo-12-title">Clean code: principios que siguen vigentes</h2>
+            <div class="modal__body">
+                <p>Este artículo se enfoca en las especificaciones y el valor real que aporta este dispositivo frente a sus competidores.</p>
+                <p>Forma parte de la categoría <strong>Gadgets</strong> dentro de Nexus Tech, junto a otros artículos relacionados que puedes explorar desde los filtros de la izquierda.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-articulo-13">
+        <a href="#" class="modal__overlay" aria-label="Cerrar"></a>
+        <div class="modal__dialog" role="dialog" aria-labelledby="modal-articulo-13-title">
+            <a href="#" class="modal__close" aria-label="Cerrar">&times;</a>
+            <span class="modal__tag">Ciberseguridad</span>
+            <h2 class="modal__title" id="modal-articulo-13-title">Ciudades inteligentes: sensores por todas partes</h2>
+            <div class="modal__body">
+                <p>Este artículo se enfoca en los riesgos concretos y las medidas que puedes aplicar hoy mismo para protegerte.</p>
+                <p>Forma parte de la categoría <strong>Ciberseguridad</strong> dentro de Nexus Tech, junto a otros artículos relacionados que puedes explorar desde los filtros de la izquierda.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-articulo-14">
+        <a href="#" class="modal__overlay" aria-label="Cerrar"></a>
+        <div class="modal__dialog" role="dialog" aria-labelledby="modal-articulo-14-title">
+            <a href="#" class="modal__close" aria-label="Cerrar">&times;</a>
+            <span class="modal__tag">Desarrollo de Software</span>
+            <h2 class="modal__title" id="modal-articulo-14-title">Smartwatches con monitoreo de salud avanzado</h2>
+            <div class="modal__body">
+                <p>Este artículo se enfoca en buenas prácticas y ejemplos aplicables directamente en tus proyectos.</p>
+                <p>Forma parte de la categoría <strong>Desarrollo de Software</strong> dentro de Nexus Tech, junto a otros artículos relacionados que puedes explorar desde los filtros de la izquierda.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-articulo-15">
+        <a href="#" class="modal__overlay" aria-label="Cerrar"></a>
+        <div class="modal__dialog" role="dialog" aria-labelledby="modal-articulo-15-title">
+            <a href="#" class="modal__close" aria-label="Cerrar">&times;</a>
+            <span class="modal__tag">Tendencias</span>
+            <h2 class="modal__title" id="modal-articulo-15-title">Zero Trust: el modelo de seguridad que se impone</h2>
+            <div class="modal__body">
+                <p>Este artículo se enfoca en hacia dónde va esta tecnología y qué tan cerca está de llegar al mercado masivo.</p>
+                <p>Forma parte de la categoría <strong>Tendencias</strong> dentro de Nexus Tech, junto a otros artículos relacionados que puedes explorar desde los filtros de la izquierda.</p>
+            </div>
+        </div>
+    </div>
 
 </body>
 </html>
