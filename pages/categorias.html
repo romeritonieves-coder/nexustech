@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus Tech | Categorías</title>
+    <link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header__container">
+            <a href="../index.html" class="logo">
+                <img src="../assets/img/logo.png" alt="Nexus Tech" class="logo__img">
+            </a>
+            <button class="nav__toggle" aria-label="Abrir menú">☰</button>
+            <nav>
+                <ul class="header__nav-list">
+                    <li><a href="../index.html" class="nav__link">Inicio</a></li>
+                    <li><a href="./categorias.html" class="nav__link nav__link--active">Categorías</a></li>
+                    <li><a href="./resenas.html" class="nav__link">Reseñas</a></li>
+                    <li><a href="./comunidad.html" class="nav__link">Comunidad</a></li>
+                    <li><a href="./eventos.html" class="nav__link">Eventos</a></li>
+                    <li><a href="./contacto.html" class="nav__link">Contacto</a></li>
+                </ul>
+            </nav>
+            <a href="./contacto.html" class="btn btn--primary">Suscribirse</a>
+        </div>
+    </header>
+
+    <main class="categorias__layout">
+
+        <aside class="filters">
+            <h2 class="filters__title">Filtros</h2>
+            <input type="search" class="filters__search" placeholder="Buscar artículos...">
+
+            <div class="filters__group">
+                <h3 class="filters__group-title">Categoría</h3>
+                <label class="filters__item"><input type="checkbox"> Inteligencia Artificial</label>
+                <label class="filters__item"><input type="checkbox"> Gadgets</label>
+                <label class="filters__item"><input type="checkbox"> Ciberseguridad</label>
+                <label class="filters__item"><input type="checkbox"> Desarrollo de Software</label>
+                <label class="filters__item"><input type="checkbox"> Tendencias</label>
+            </div>
+
+            <div class="filters__group">
+                <h3 class="filters__group-title">Fecha de publicación</h3>
+                <label class="filters__item"><input type="radio" name="fecha"> Últimos 7 días</label>
+                <label class="filters__item"><input type="radio" name="fecha"> Últimos 30 días</label>
+                <label class="filters__item"><input type="radio" name="fecha"> Más antiguos</label>
+            </div>
+        </aside>
+
+        <section>
+            <h1 class="section-title" style="text-align:left; margin-top:0;">Categorías</h1>
+            <div class="article-grid article-grid--categorias">
+
+                <article class="article-card">
+                    <div class="article-card__image-wrapper">
+                        <img src="../assets/img/categorias-articulo-01.jpg" alt="ChatGPT vs Gemini: comparativa 2026" class="article-card__image">
+                        <span class="article-card__category">Inteligencia Artificial</span>
+                    </div>
+                    <div class="article-card__body">
+                        <div class="article-card__meta">
+                            <span>2 Jul, 2026</span>
+                            <span>Por Juan Pérez</span>
+                        </div>
+                        <h3 class="article-card__title">ChatGPT vs Gemini: comparativa 2026</h3>
+                        <p class="article-card__description">Análisis y contexto sobre inteligencia artificial explicado de forma clara.</p>
+                        <a href="#" class="article-card__link">Leer más →</a>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="article-card__image-wrapper">
+                        <img src="../assets/img/categorias-articulo-02.jpg" alt="El nuevo procesador ARM que promete duplicar la batería" class="article-card__image">
+                        <span class="article-card__category">Gadgets</span>
+                    </div>
+                    <div class="article-card__body">
+                        <div class="article-card__meta">
+                            <span>3 Jul, 2026</span>
+                            <span>Por María García</span>
+                        </div>
+                        <h3 class="article-card__title">El nuevo procesador ARM que promete duplicar la batería</h3>
+                        <p class="article-card__description">Análisis y contexto sobre gadgets explicado de forma clara.</p>
+                        <a href="#" class="article-card__link">Leer más →</a>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="article-card__image-wrapper">
+                        <img src="../assets/img/categorias-articulo-03.jpg" alt="Cómo detectar un correo de phishing en segundos" class="article-card__image">
+                        <span class="article-card__category">Ciberseguridad</span>
+                    </div>
+                    <div class="article-card__body">
+                        <div class="article-card__meta">
+                            <span>4 Jul, 2026</span>
+                            <span>Por Carlos Rodríguez</span>
+                        </div>
+                        <h3 class="article-card__title">Cómo detectar un correo de phishing en segundos</h3>
+                        <p class="article-card__description">Análisis y contexto sobre ciberseguridad explicado de forma clara.</p>
+                        <a href="#" class="article-card__link">Leer más →</a>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="article-card__image-wrapper">
+                        <img src="../assets/img/categorias-articulo-04.jpg" alt="10 atajos de teclado que todo dev debería conocer" class="article-card__image">
+                        <span class="article-card__category">Desarrollo de Software</span>
+                    </div>
+                    <div class="article-card__body">
+                        <div class="article-card__meta">
+                            <span>5 Jul, 2026</span>
+                            <span>Por Laura Gómez</span>
+                        </div>
+                        <h3 class="article-card__title">10 atajos de teclado que todo dev debería conocer</h3>
+                        <p class="article-card__description">Análisis y contexto sobre desarrollo de software explicado de forma clara.</p>
+                        <a href="#" class="article-card__link">Leer más →</a>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="article-card__image-wrapper">
+                        <img src="../assets/img/categorias-articulo-05.jpg" alt="La computación cuántica da un salto silencioso" class="article-card__image">
+                        <span class="article-card__category">Tendencias</span>
+                    </div>
+                    <div class="article-card__body">
+                        <div class="article-card__meta">
+                            <span>6 Jul, 2026</span>
+                            <span>Por Andrés Torres</span>
+                        </div>
+                        <h3 class="article-card__title">La computación cuántica da un salto silencioso</h3>
+                        <p class="article-card__description">Análisis y contexto sobre tendencias explicado de forma clara.</p>
+                        <a href="#" class="article-card__link">Leer más →</a>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="article-card__image-wrapper">
+                        <img src="../assets/img/categorias-articulo-06.jpg" alt="Auriculares con cancelación de ruido: guía de compra" class="article-card__image">
+                        <span class="article-card__category">Inteligencia Artificial</span>
+                    </div>
+                    <div class="article-card__body">
+                        <div class="article-card__meta">
+                            <span>7 Jul, 2026</span>
+                            <span>Por Sofía Ramírez</span>
+                        </div>
+                        <h3 class="article-card__title">Auriculares con cancelación de ruido: guía de compra</h3>
+                        <p class="article-card__description">Análisis y contexto sobre inteligencia artificial explicado de forma clara.</p>
+                        <a href="#" class="article-card__link">Leer más →</a>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="article-card__image-wrapper">
+                        <img src="../assets/img/categorias-articulo-07.jpg" alt="Ransomware as a Service: la amenaza que crece" class="article-card__image">
+                        <span class="article-card__category">Gadgets</span>
+                    </div>
+                    <div class="article-card__body">
+                        <div class="article-card__meta">
+                            <span>8 Jul, 2026</span>
+                            <span>Por Juan Pérez</span>
+                        </div>
+                        <h3 class="article-card__title">Ransomware as a Service: la amenaza que crece</h3>
+                        <p class="article-card__description">Análisis y contexto sobre gadgets explicado de forma clara.</p>
+                        <a href="#" class="article-card__link">Leer más →</a>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="article-card__image-wrapper">
+                        <img src="../assets/img/categorias-articulo-08.jpg" alt="Frameworks JavaScript: qué elegir en 2026" class="article-card__image">
+                        <span class="article-card__category">Ciberseguridad</span>
+                    </div>
+                    <div class="article-card__body">
+                        <div class="article-card__meta">
+                            <span>9 Jul, 2026</span>
+                            <span>Por María García</span>
+                        </div>
+                        <h3 class="article-card__title">Frameworks JavaScript: qué elegir en 2026</h3>
+                        <p class="article-card__description">Análisis y contexto sobre ciberseguridad explicado de forma clara.</p>
+                        <a href="#" class="article-card__link">Leer más →</a>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="article-card__image-wrapper">
+                        <img src="../assets/img/categorias-articulo-09.jpg" alt="Realidad aumentada en el retail: casos reales" class="article-card__image">
+                        <span class="article-card__category">Desarrollo de Software</span>
+                    </div>
+                    <div class="article-card__body">
+                        <div class="article-card__meta">
+                            <span>10 Jul, 2026</span>
+                            <span>Por Carlos Rodríguez</span>
+                        </div>
+                        <h3 class="article-card__title">Realidad aumentada en el retail: casos reales</h3>
+                        <p class="article-card__description">Análisis y contexto sobre desarrollo de software explicado de forma clara.</p>
+                        <a href="#" class="article-card__link">Leer más →</a>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="article-card__image-wrapper">
+                        <img src="../assets/img/categorias-articulo-10.jpg" alt="Robots domésticos: ¿listos para el hogar?" class="article-card__image">
+                        <span class="article-card__category">Tendencias</span>
+                    </div>
+                    <div class="article-card__body">
+                        <div class="article-card__meta">
+                            <span>11 Jul, 2026</span>
+                            <span>Por Laura Gómez</span>
+                        </div>
+                        <h3 class="article-card__title">Robots domésticos: ¿listos para el hogar?</h3>
+                        <p class="article-card__description">Análisis y contexto sobre tendencias explicado de forma clara.</p>
+                        <a href="#" class="article-card__link">Leer más →</a>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="article-card__image-wrapper">
+                        <img src="../assets/img/categorias-articulo-11.jpg" alt="Autenticación sin contraseña: el estándar que llega" class="article-card__image">
+                        <span class="article-card__category">Inteligencia Artificial</span>
+                    </div>
+                    <div class="article-card__body">
+                        <div class="article-card__meta">
+                            <span>12 Jul, 2026</span>
+                            <span>Por Andrés Torres</span>
+                        </div>
+                        <h3 class="article-card__title">Autenticación sin contraseña: el estándar que llega</h3>
+                        <p class="article-card__description">Análisis y contexto sobre inteligencia artificial explicado de forma clara.</p>
+                        <a href="#" class="article-card__link">Leer más →</a>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="article-card__image-wrapper">
+                        <img src="../assets/img/categorias-articulo-12.jpg" alt="Clean code: principios que siguen vigentes" class="article-card__image">
+                        <span class="article-card__category">Gadgets</span>
+                    </div>
+                    <div class="article-card__body">
+                        <div class="article-card__meta">
+                            <span>13 Jul, 2026</span>
+                            <span>Por Sofía Ramírez</span>
+                        </div>
+                        <h3 class="article-card__title">Clean code: principios que siguen vigentes</h3>
+                        <p class="article-card__description">Análisis y contexto sobre gadgets explicado de forma clara.</p>
+                        <a href="#" class="article-card__link">Leer más →</a>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="article-card__image-wrapper">
+                        <img src="../assets/img/categorias-articulo-13.jpg" alt="Ciudades inteligentes: sensores por todas partes" class="article-card__image">
+                        <span class="article-card__category">Ciberseguridad</span>
+                    </div>
+                    <div class="article-card__body">
+                        <div class="article-card__meta">
+                            <span>14 Jul, 2026</span>
+                            <span>Por Juan Pérez</span>
+                        </div>
+                        <h3 class="article-card__title">Ciudades inteligentes: sensores por todas partes</h3>
+                        <p class="article-card__description">Análisis y contexto sobre ciberseguridad explicado de forma clara.</p>
+                        <a href="#" class="article-card__link">Leer más →</a>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="article-card__image-wrapper">
+                        <img src="../assets/img/categorias-articulo-14.jpg" alt="Smartwatches con monitoreo de salud avanzado" class="article-card__image">
+                        <span class="article-card__category">Desarrollo de Software</span>
+                    </div>
+                    <div class="article-card__body">
+                        <div class="article-card__meta">
+                            <span>15 Jul, 2026</span>
+                            <span>Por María García</span>
+                        </div>
+                        <h3 class="article-card__title">Smartwatches con monitoreo de salud avanzado</h3>
+                        <p class="article-card__description">Análisis y contexto sobre desarrollo de software explicado de forma clara.</p>
+                        <a href="#" class="article-card__link">Leer más →</a>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="article-card__image-wrapper">
+                        <img src="../assets/img/categorias-articulo-15.jpg" alt="Zero Trust: el modelo de seguridad que se impone" class="article-card__image">
+                        <span class="article-card__category">Tendencias</span>
+                    </div>
+                    <div class="article-card__body">
+                        <div class="article-card__meta">
+                            <span>16 Jul, 2026</span>
+                            <span>Por Carlos Rodríguez</span>
+                        </div>
+                        <h3 class="article-card__title">Zero Trust: el modelo de seguridad que se impone</h3>
+                        <p class="article-card__description">Análisis y contexto sobre tendencias explicado de forma clara.</p>
+                        <a href="#" class="article-card__link">Leer más →</a>
+                    </div>
+                </article>
+            </div>
+
+            <nav class="pagination" aria-label="Paginación">
+                <a href="#" class="pagination__link">Anterior</a>
+                <a href="#" class="pagination__link pagination__link--active">1</a>
+                <a href="#" class="pagination__link">2</a>
+                <a href="#" class="pagination__link">3</a>
+                <a href="#" class="pagination__link">Siguiente</a>
+            </nav>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__grid">
+            <div>
+                <img src="../assets/img/logo.png" alt="Nexus Tech" class="footer__logo">
+                <p class="footer-description">El blog líder en tecnología.</p>
+            </div>
+            <div>
+                <h3 class="footer__title">Categorías</h3>
+                <a href="#" class="footer__link">Tecnología</a>
+                <a href="#" class="footer__link">Desarrollo</a>
+            </div>
+            <div>
+                <h3 class="footer__title">Empresa</h3>
+                <a href="../index.html" class="footer__link">Inicio</a>
+                <a href="./contacto.html" class="footer__link">Contáctenos</a>
+            </div>
+            <div>
+                <h3 class="footer__title">Contacto</h3>
+                <p class="footer-description">contact@nexustech.dev</p>
+            </div>
+        </div>
+        <p style="text-align:center; margin-top: var(--space-xl); color: var(--color-text-secondary); font-size: var(--fs-sm);">© 2026 Nexus Tech. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
