@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus Tech | Contacto</title>
+    <link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header__container">
+            <a href="../index.html" class="logo">
+                <img src="../assets/img/logo.png" alt="Nexus Tech" class="logo__img">
+            </a>
+            <input type="checkbox" id="nav-toggle" class="nav__toggle-input">
+            <label for="nav-toggle" class="nav__toggle" aria-label="Abrir menú">☰</label>
+            <nav>
+                <ul class="header__nav-list">
+                    <li><a href="../index.html" class="nav__link">Inicio</a></li>
+                    <li><a href="./categorias.html" class="nav__link">Categorías</a></li>
+                    <li><a href="./resenas.html" class="nav__link">Reseñas</a></li>
+                    <li><a href="./comunidad.html" class="nav__link">Comunidad</a></li>
+                    <li><a href="./eventos.html" class="nav__link">Eventos</a></li>
+                    <li><a href="./contacto.html" class="nav__link nav__link--active">Contacto</a></li>
+                    <li><a href="./landing.html" class="nav__link">landing</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contact__layout">
+        <section>
+            <h1 class="section-title" style="text-align:left;">Contáctanos</h1>
+
+            <form class="contact-form" novalidate>
+                <div class="form-field">
+                    <label class="form-field__label" for="nombre">Nombre</label>
+                    <input class="form-field__input" type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                </div>
+                <div class="form-field">
+                    <label class="form-field__label" for="correo">Correo electrónico</label>
+                    <input class="form-field__input" type="email" id="correo" name="correo" placeholder="tucorreo@ejemplo.com" required>
+                </div>
+                <div class="form-field">
+                    <label class="form-field__label" for="mensaje">Mensaje</label>
+                    <textarea class="form-field__textarea" id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn--primary">Enviar</button>
+            </form>
+        </section>
+
+        <section>
+            <h2 class="section-title" style="text-align:left;">Ubicación</h2>
+            <!-- IMG 01 contacto: mapa -->
+            <img src="../assets/img/contacto-mapa.jpg" alt="Mapa estático de la ubicación de las oficinas de Nexus Tech" class="contact__map-img">
+
+            <h2 class="section-title" style="text-align:left;">Síguenos</h2>
+            <div style="display:flex; gap: var(--space-md);">
+                <a href="https://twitter.com" class="social-link--animated" aria-label="Twitter" target="_blank" rel="noopener">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                    </svg>
+                </a>
+                <a href="https://instagram.com" class="social-link--animated" aria-label="Instagram" target="_blank" rel="noopener">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.643.069 4.849 0 3.204-.012 3.584-.069 4.849-.148 3.228-1.667 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.252-.148-4.771-1.691-4.919-4.919-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.584.07-4.849.148-3.228 1.667-4.771 4.919-4.919 1.266-.057 1.644-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.072 1.687-.072 4.947 0 3.259.014 3.668.072 4.947.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.358-.2 6.78-2.618 6.98-6.98.059-1.28.072-1.689.072-4.948 0-3.259-.013-3.668-.072-4.948-.2-4.358-2.618-6.78-6.98-6.98C15.668 2.177 15.261 2.163 12 2.163zm0 5.838c-3.403 0-6.167 2.764-6.167 6.167s2.764 6.167 6.167 6.167 6.167-2.764 6.167-6.167S15.403 8.001 12 8.001zm0 10.166c-2.209 0-4-1.791-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44 0 .795.645 1.44 1.441 1.44.795 0 1.439-.645 1.439-1.44 0-.795-.644-1.44-1.439-1.44z" />
+                    </svg>
+                </a>
+                <a href="https://linkedin.com" class="social-link--animated" aria-label="LinkedIn" target="_blank" rel="noopener">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.048c.476-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 11.001-4.124 2.062 2.062 0 010 4.124zM7.114 20.452H3.558V9h3.556v11.452z" />
+                    </svg>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__grid">
+            <div>
+                <img src="../assets/img/logo.png" alt="Nexus Tech" class="footer__logo">
+            </div>
+            <div>
+                <h3 class="footer__title">Categorías</h3>
+                <a href="./categorias.html" class="footer__link">Ver todas</a>
+            </div>
+            <div>
+                <h3 class="footer__title">Empresa</h3>
+                <a href="../index.html" class="footer__link">Inicio</a>
+            </div>
+            <div>
+                <h3 class="footer__title">Contacto</h3>
+                <p class="footer-description">contact@nexustech.dev</p>
+            </div>
+        </div>
+        <p style="text-align:center; margin-top: var(--space-xl); color: var(--color-text-secondary); font-size: var(--fs-sm);">© 2026 Nexus Tech. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
